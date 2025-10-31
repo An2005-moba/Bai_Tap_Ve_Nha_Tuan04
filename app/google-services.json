@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "124948361045",
+    "project_id": "uthsmarttasks-f29ae",
+    "storage_bucket": "uthsmarttasks-f29ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:124948361045:android:37cbf819ee05e3ffa249dc",
+        "android_client_info": {
+          "package_name": "com.example.bai_tap_tuan04"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAj5U6P4Cw5JPjHwtQC55PM6I5NUs7ccmc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
